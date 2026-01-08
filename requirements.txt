@@ -1,0 +1,9 @@
+PyExecJS
+requests
+loguru
+python-dotenv
+retry
+openpyxl
+playwright
+gunicorn
+flask
